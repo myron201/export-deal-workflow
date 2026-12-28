@@ -1,0 +1,43 @@
+{
+  "deal_id": "EXAMPLE-001",
+  "note": "全部虚构示例，无真实客户数据",
+  "current_stage": "negotiation",
+  "history": [
+    "inquiry",
+    "qualification",
+    "quotation",
+    "sample_pi",
+    "negotiation"
+  ],
+  "fields": {
+    "buyer_country": "Exampleland",
+    "product_interest": "household cleaning spray (fictional)",
+    "grade": "A",
+    "first_reply_hours": 3,
+    "spec_confirmed": true,
+    "quantity": 12000,
+    "target_price": "USD 0.80/pc (fictional)",
+    "delivery_term": "FOB",
+    "cost_breakdown_done": true,
+    "quote_valid_days": 15,
+    "tier_pricing": true,
+    "quote_approved_by_human": true,
+    "sample_status": "feedback_received",
+    "pi_payment_terms": "30% deposit, 70% before shipment (fictional)",
+    "pi_delivery_date": "2027-02-01",
+    "objections": [
+      {
+        "type": "price",
+        "response_strategy": "梯度价: 20000件单价下调, 换首单数量承诺"
+      }
+    ],
+    "concession_log": [
+      {
+        "conceded": "单价下调3%",
+        "in_exchange": "数量从12000提到20000"
+      }
+    ]
+  },
+  "next_action": "发送修订PI并确认付款时间",
+  "next_action_due": "2027-01-05"
+}
